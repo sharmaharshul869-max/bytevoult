@@ -1,0 +1,34 @@
+{
+  "name": "bytevault-backend",
+  "version": "1.0.0",
+  "description": "Backend for ByteVault Cloud Storage Application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "bytevault",
+    "cloud-storage",
+    "express",
+    "nodejs",
+    "docker",
+    "devops"
+  ],
+  "author": "Harshul Sharma",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
+
